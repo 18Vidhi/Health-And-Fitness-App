@@ -1,0 +1,8 @@
+*/
+
+squat.tflite
+*.csv
+
+pose_labels.txt
+
+!/venv
